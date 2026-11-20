@@ -50,15 +50,15 @@ inject:
   head:
     - |
       <style>
-        #article-container p, #article-container li, #article-container blockquote, #article-container table { font-size: 24px; }
-        #article-container h1 { font-size: calc(2em + 6px); }
-        #article-container h2 { font-size: calc(1.5em + 6px); }
-        #article-container h3 { font-size: calc(1.17em + 6px); }
-        #article-container h4 { font-size: calc(1em + 6px); }
-        #article-container h5 { font-size: calc(.83em + 6px); }
-        #article-container h6 { font-size: calc(.67em + 6px); }
-        #post-info .post-title { font-size: calc(2.5em + 6px); }
-        @media (max-width: 768px) { #post-info .post-title { font-size: calc(2.1em + 6px); } }
+        #article-container p, #article-container li, #article-container blockquote, #article-container table { font-size: 20px; line-height: 1.65; }
+        #article-container h1 { font-size: calc(2em + 2px); }
+        #article-container h2 { font-size: calc(1.5em + 2px); }
+        #article-container h3 { font-size: calc(1.17em + 2px); }
+        #article-container h4 { font-size: calc(1em + 2px); }
+        #article-container h5 { font-size: calc(.83em + 2px); }
+        #article-container h6 { font-size: calc(.67em + 2px); }
+        #post-info .post-title { font-size: calc(2.5em + 2px); }
+        @media (max-width: 768px) { #post-info .post-title { font-size: calc(2.1em + 2px); } }
       </style>
   bottom:
     - "<script>if(document.querySelector('#page-header.full_page')){var s=document.createElement('script');s.src=new URL('js/meteor-hero.js',location.href);document.body.appendChild(s)}</script>"
